@@ -169,4 +169,4 @@ Os outros clientes de teste (`pedro@email.com` e `anaclara@email.com`) também u
 
 ## Link do repositório
 
-https://github.com/SEU-USUARIO/casa_do_acorde
+https://github.com/eucxlhx/casa_do_acorde
