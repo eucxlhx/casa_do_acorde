@@ -167,3 +167,20 @@ INSERT INTO itens_pedido (pedido_id, produto_id, quantidade, preco_unitario) VAL
 (3, 14, 1,   69.90),
 (3, 11, 1,   39.90),
 (4, 8,  1, 1599.00);
+
+-- Fotos cadastradas no painel da loja
+UPDATE produtos SET imagem = 'prod_6b08f6ea7b4bf.jpeg' WHERE id = 1;
+UPDATE produtos SET imagem = 'prod_6b08f6c5b796d.jpeg' WHERE id = 2;
+UPDATE produtos SET imagem = 'prod_6b08f7028b855.jpeg' WHERE id = 3;
+UPDATE produtos SET imagem = 'prod_6b08f75f80789.jpeg' WHERE id = 4;
+UPDATE produtos SET imagem = 'prod_6b08f778be155.jpeg' WHERE id = 5;
+UPDATE produtos SET imagem = 'prod_6b08f6963c823.jpeg' WHERE id = 6;
+UPDATE produtos SET imagem = 'prod_6b08f672dfa03.jpeg' WHERE id = 7;
+UPDATE produtos SET imagem = 'prod_6b08f71f2a6bf.jpeg' WHERE id = 8;
+UPDATE produtos SET imagem = 'prod_6b08f73a36ecf.jpeg' WHERE id = 9;
+UPDATE produtos SET imagem = 'prod_6b08f61da6c86.jpeg' WHERE id = 10;
+UPDATE produtos SET imagem = 'prod_6b08f605c0ea5.jpeg' WHERE id = 11;
+UPDATE produtos SET imagem = 'prod_6b08f6b07e87b.jpeg' WHERE id = 12;
+UPDATE produtos SET imagem = 'prod_6b08f5e12a81f.jpeg' WHERE id = 13;
+UPDATE produtos SET imagem = 'prod_6b08f634a9b29.jpeg' WHERE id = 14;
+UPDATE produtos SET imagem = 'prod_6b08f6515c4b8.jpeg' WHERE id = 15;
