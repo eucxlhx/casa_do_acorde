@@ -130,7 +130,7 @@ Os outros clientes de teste (`pedro@email.com` e `anaclara@email.com`) também u
 
 **Página inicial**
 
-![Home](docs/prints/01-home.png)
+![Home](https://raw.githubusercontent.com/eucxlhx/casa_do_acorde/main/docs/prints/01-home.png?v=2)
 
 **Detalhes do produto**
 
